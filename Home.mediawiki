@@ -1,0 +1,16 @@
+==YAJAP==
+Yet Another Java framework for Audio Processing 
+
+YAJAP is a framework for real time audio processing.
+
+The audio components can be linked in a circuit to compose an application. The main available components are:
+* Signal sources: microphone, audio files readers
+* Signal consumers: speakers, file writer, display, power meters
+* Signal transformers: amplifiers, DFT
+
+It is possible to define custom audio components, YAJAP will help test them and monitoring their performances.
+
+YAJAP exploit a lock-free multi-thread design to achieve real time performances. 
+
+The main application YAJAP is developed for is music transcription for guitar. The application is distributed as example with the framework.
+
